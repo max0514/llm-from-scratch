@@ -1,0 +1,19 @@
+# Course material: clone it from the official repositories (see README.md)
+/assignment1-basics/
+/lectures/
+
+# Local notes for the AI assistant
+CLAUDE.md
+.claude/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Local files
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
